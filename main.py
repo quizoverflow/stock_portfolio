@@ -109,7 +109,8 @@ class App:
     def refelect(self):
         pass
     def search(self):
-        win = SearchWindow(self.root,"조건별종목검색",self.update_main)
+        win = SearchWindow("조건별종목검색",self.update_main)
+        # win = SearchWindow(self.root,"조건별종목검색",self.update_main)
 
     def delete(self):
         to_del = list(self.listbox.curselection())
