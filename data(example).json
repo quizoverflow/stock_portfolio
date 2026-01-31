@@ -1,0 +1,20 @@
+{
+	"meta": {
+		"updated_date": ""
+	},
+	"item": {
+		"현금": {
+			"type": "cash",
+			"total": 1000000,
+			"ratio": 14.29
+		},
+		"삼성전자": {
+			"type": "stock",
+			"ticker": "005970",
+			"total_stock": 40,
+			"total": 6000000,
+			"buy_price": 138000,
+			"ratio": 85.71
+		}
+	}
+}

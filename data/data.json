@@ -1,0 +1,36 @@
+{
+	"meta": {
+		"updated_date": "",
+		"market_update": "20260130",
+		"user_settings": {
+			"per": [
+				0,
+				12
+			],
+			"pbr": [
+				0,
+				1
+			],
+			"cap": [
+				10,
+				10000
+			],
+			"market": "전체"
+		}
+	},
+	"history": {},
+	"item": {
+		"현금": {
+			"type": "현금",
+			"total": 2000000,
+			"ratio": 14.29
+		},
+		"삼성전자": {
+			"type": "주식",
+			"ticker": "005930",
+			"total": 6200000,
+			"amount": 48,
+			"date": "2026-1-20"
+		}
+	}
+}
